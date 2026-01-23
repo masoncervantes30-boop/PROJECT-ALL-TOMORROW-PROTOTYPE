@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://ddxno8lso41yf"]
+
+[ext_resource type="Script" uid="uid://sgeik4rup2jj" path="res://player.gd" id="1_wtcfe"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0e48y"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_epypp"]
+size = Vector2(32, 32)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(320, 204)
+script = ExtResource("1_wtcfe")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player"]
+texture = SubResource("PlaceholderTexture2D_0e48y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+shape = SubResource("RectangleShape2D_epypp")

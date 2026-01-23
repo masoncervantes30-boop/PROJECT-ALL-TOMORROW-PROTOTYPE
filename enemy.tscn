@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://bb3rppv7f1xk"]
+
+[ext_resource type="Script" uid="uid://jmnfg3fkacxx" path="res://Enemy.gd" id="1_7k104"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_4gyqm"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qi2p4"]
+size = Vector2(32, 32)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Enemy" type="CharacterBody2D" parent="."]
+script = ExtResource("1_7k104")
+
+[node name="Sprite2D" type="Sprite2D" parent="Enemy"]
+texture = SubResource("PlaceholderTexture2D_4gyqm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy"]
+shape = SubResource("RectangleShape2D_qi2p4")
+debug_color = Color(1, 0, 0, 0.41960785)
